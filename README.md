@@ -1,6 +1,6 @@
 # US case law: The intermediate appellate courts of Connecticut
 
-Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the intermediate appellate courts of Connecticut, United States, which global-law reads at `united-states/connecticut-appellate/caselaw/`.
+Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the intermediate appellate courts of Connecticut, United States, which global-law reads at `united-states/connecticut/appellate/caselaw/`.
 
 Every published opinion of the intermediate appellate courts of Connecticut in the Caselaw Access Project, as a git history: one file per decision, one commit
 per decision, dated the day it was decided. 16,575 decisions from 1916-12-17 to the end of the source (Conn. App., A.3d, Conn. Supp.).
